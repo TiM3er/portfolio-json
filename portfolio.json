@@ -1,0 +1,7 @@
+{
+  "name": "Piotr Witowski",
+  "role": "Senior Java Developer",
+  "location": "Warsaw, Poland",
+  "skills": ["Java", "Spring Boot", "Kubernetes", "Kafka", "Azure", "Security"],
+  "certificates": ["Azure Fundamentals", "SUSE Linux", "DB2 SQL Workshop"]
+}
