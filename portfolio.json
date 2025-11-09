@@ -2,6 +2,67 @@
   "name": "Piotr Witowski",
   "role": "Senior Java Developer",
   "location": "Warsaw, Poland",
-  "skills": ["Java", "Spring Boot", "Kubernetes", "Kafka", "Azure", "Security"],
-  "certificates": ["Azure Fundamentals", "SUSE Linux", "DB2 SQL Workshop"]
+  "skills": [
+    "Java",
+    "Spring Boot",
+    "Kubernetes",
+    "Kafka",
+    "Azure",
+    "Security"
+  ],
+  "certificates": [
+    "Azure Fundamentals",
+    "SUSE Linux",
+    "DB2 SQL Workshop"
+  ],
+  "education": [
+    {
+      "degree": "Master Degree of Cryptology and Cyber Security",
+      "university": "Military University of Technology Jarosław Dąbrowski in Warsaw",
+      "specialization": "Information Security",
+      "years": [
+        2021,
+        2023
+      ]
+    },
+    {
+      "degree": "Engineer Degree of Cryptology and Cyber Security",
+      "university": "Military University of Technology Jarosław Dąbrowski in Warsaw",
+      "specialization": "Information Security",
+      "years": [
+        2016,
+        2020
+      ]
+    }
+  ],
+  "works": [
+    {
+      "currentJob": true,
+      "company": "Uniqa",
+      "jobTitle": "Software Engineer",
+      "startWork": "03.2025",
+      "endWork": null,
+      "responsibles": [
+        "Monitoring and responding to incidents during on-call duties",
+        "Preparation and implementation of solutions using WebSocket technology",
+        "Collaboration with development, DevOps, and QA teams to deliver and maintain system solutions",
+        "Analysis and implementation of business requirements to provide optimal technical solutions",
+        "Work on legacy systems running on WebSphere Application Server (WAS)",
+        "Support during production deployments and post-deployment verification",
+        "Migration of source code repositories from SVN to Git"
+      ]
+    },
+    {
+      "currentJob": false,
+      "company": "Ergo Technology and Services ",
+      "jobTitle": "System Engineer",
+      "startWork": "07.2024",
+      "endWork": "02.2025",
+      "responsibles": [
+        "Monitoring Internal Kafka platform.",
+        "Implementation of Kafka connect endpoints",
+        "Review of Kafka services and automations."
+      ]
+    }
+  ]
 }
